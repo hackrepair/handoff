@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Switch coding agents without starting over. Handoff keeps your decisions, uncommitted work, and next step in one short project checkpoint.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Handoff — Pick up where you left off">
+  <meta property="og:description" content="A shared project checkpoint for Claude Code, Codex, and Antigravity.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/hackrepair/handoff/main/assets/hero.jpg">
+  <meta property="og:image:alt" content="Handoff. Pick up where the last model left off.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f8f3">
+  <title>Handoff — Pick up where you left off</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> Handoff</a>
+      <nav aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="https://github.com/hackrepair/handoff">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-intro">
+        <h1 id="hero-title">Pick up where<br class="desktop-break"> you left off.</h1>
+        <p>Switch coding agents without retelling the project. Handoff keeps your decisions, uncommitted changes, and next step in a short checkpoint the next agent can read.</p>
+        <div class="install">
+          <p class="install-label">Install in your project</p>
+          <div class="command">
+            <code id="install-command" tabindex="-1">npx skills add hackrepair/handoff --skill handoff</code>
+            <button id="copy-install" type="button" hidden>Copy<span class="visually-hidden"> install command</span></button>
+          </div>
+          <p id="copy-status" class="copy-status" role="status"></p>
+          <a class="quiet-link" href="https://www.skills.sh/hackrepair/handoff/handoff">View on skills.sh</a>
+        </div>
+      </div>
+
+      <section class="checkpoint" aria-labelledby="checkpoint-title">
+        <header class="checkpoint-header">
+          <span class="file-name">PROJECT.md</span>
+          <span class="sample-label">Text-counter demo</span>
+        </header>
+        <div class="checkpoint-body">
+          <h2 id="checkpoint-title">Resume here</h2>
+          <div class="phase-controls" role="group" aria-label="Choose a handoff stage" hidden>
+            <button type="button" aria-pressed="true" data-stage="codex">Codex</button>
+            <button type="button" aria-pressed="false" data-stage="antigravity">Antigravity</button>
+            <button type="button" aria-pressed="false" data-stage="claude">Claude Code</button>
+          </div>
+          <div class="checkpoint-example" aria-live="polite">
+            <section class="phase" data-panel="codex">
+              <h3>After Codex</h3>
+              <dl>
+                <div><dt>Done</dt><dd>Count lines and words in a UTF-8 file.</dd></div>
+                <div><dt>Verified</dt><dd>Five checks passed. The sample has two lines and six words.</dd></div>
+                <div><dt>Next</dt><dd>Add JSON output and tests on the same draft PR.</dd></div>
+              </dl>
+            </section>
+            <section class="phase" data-panel="antigravity">
+              <h3>After Antigravity</h3>
+              <dl>
+                <div><dt>Done</dt><dd>JSON output and six tests. Changes are still uncommitted.</dd></div>
+                <div><dt>Verified</dt><dd>Six tests passed in the local working copy.</dd></div>
+                <div><dt>Next</dt><dd>Open this same folder and add support for stdin.</dd></div>
+              </dl>
+            </section>
+            <section class="phase" data-panel="claude">
+              <h3>After Claude Code</h3>
+              <dl>
+                <div><dt>Done</dt><dd>Stdin works in both formats. The changes are on the same PR.</dd></div>
+                <div><dt>Verified</dt><dd>All nine tests passed on local <code>main</code> after the merge.</dd></div>
+                <div><dt>Next</dt><dd>The demo is complete. Keep the checkpoint as a reference.</dd></div>
+              </dl>
+            </section>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="workflow" id="how-it-works" aria-labelledby="workflow-title">
+      <h2 id="workflow-title">Try one handoff</h2>
+      <ol class="steps">
+        <li><h3>Write the checkpoint</h3><p>Say “Use Handoff for this task.” The agent records the goal and current requirements in your project doc before editing.</p></li>
+        <li><h3>Open the same folder</h3><p>When you switch agents, open the same Git worktree so the next one can see any uncommitted changes.</p></li>
+        <li><h3>Continue the task</h3><p>Enter <code>/handoff</code> in Claude Code or Antigravity, or <code>$handoff</code> in Codex. It reads the checkpoint and checks what’s on disk.</p></li>
+      </ol>
+    </section>
+
+    <section class="example-callout" aria-labelledby="example-title">
+      <div>
+        <h2 id="example-title">See what the three agents saved</h2>
+        <p>The text-counter demo shows how the same draft PR carried the work from the first test to the merge.</p>
+      </div>
+      <a class="button" href="https://github.com/hackrepair/handoff/blob/main/examples/text-counter.md">Read the completed demo</a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a href="https://github.com/hackrepair/handoff/blob/main/skills/handoff/SKILL.md">Read the skill</a>
+    <a href="https://github.com/hackrepair/handoff/issues/new">Share feedback</a>
+    <a href="https://github.com/hackrepair/handoff/blob/main/LICENSE">CC0 1.0</a>
+  </footer>
+</body>
+</html>
