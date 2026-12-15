@@ -1,5 +1,7 @@
 # Handoff
 
+[![Handoff on skills.sh](https://www.skills.sh/b/hackrepair/handoff)](https://www.skills.sh/hackrepair/handoff/handoff)
+
 ![Handoff. Pick up where the last model left off.](assets/hero.jpg)
 
 Switch coding agents without retelling the project. Handoff keeps a short set of current requirements and a **Resume here** checkpoint in your project doc. The next agent checks the working tree, sees what was verified, and picks up the next task.
