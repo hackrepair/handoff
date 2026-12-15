@@ -1,5 +1,6 @@
 ---
 name: handoff
+license: CC0-1.0
 description: Record confirmed project requirements and decisions as they arise, keep a short checkpoint before work and after meaningful progress, and resume an interrupted coding task or draft PR from the project files and working tree.
 ---
 

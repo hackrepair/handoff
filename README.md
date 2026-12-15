@@ -46,4 +46,4 @@ Tried it across two agents? [Open an issue](https://github.com/hackrepair/handof
 
 ## License
 
-A reuse license is pending.
+Handoff is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). You can copy, modify, and share it, including for commercial use, without attribution.
