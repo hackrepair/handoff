@@ -14,6 +14,12 @@ Use the current project's existing project document, usually `PROJECT.md`. Respe
 - A proposal, model inference, or open question is pending. Record it as pending only if the next agent needs it. Keep standing repo instructions in the existing `AGENTS.md` when the user intends them to guide future tasks, and link to those instructions from the project document if needed. Keep one current statement of each requirement.
 - Before asking the user to repeat a decision, check current requirements and applicable project instructions. Read the relevant part of the existing plan or PR if the decision is recorded there and it is available. Ask when the answer is missing or conflicting and the distinction affects the work.
 
+## Model check before starting or transitioning parts
+
+- When starting work on a task—and whenever finishing one distinct part of a project before beginning the next—evaluate whether the upcoming work would materially benefit from a higher-tier model currently available in your active harness (for example Codex, Antigravity, or Claude).
+- Recommend only a model that actually exists in your current harness, and only when the upgrade matters materially (such as complex architecture, security fixes, crypto or migrations, or multi-module refactoring rather than routine text or CSS edits).
+- If a higher-tier model would fit better, state before starting the next part: `Recommended model: <available model> — <brief task-specific reason>.` Then pause and ask the user whether they have changed models before proceeding. Keep the current model if they choose not to switch.
+
 ## Resume here
 
 Keep a short, current checkpoint in the project document. Update it in place. Use the following fields as needed:
