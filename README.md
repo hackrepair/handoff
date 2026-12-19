@@ -6,6 +6,8 @@
 
 Switch coding agents without retelling the project. Handoff keeps a short set of current requirements and a **Resume here** checkpoint in your project doc. The next agent checks the working tree, sees what was verified, and picks up the next task.
 
+Why? You pay $20-ish per month for three coding models that get the job done: Codex, Antigravity, and Claude. Credits run out in one; just hand off the job to the next. No mess, no fuss...
+
 ## Skill
 
 | Skill | What it does |
