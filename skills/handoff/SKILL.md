@@ -1,7 +1,7 @@
 ---
 name: handoff
 license: CC0-1.0
-description: Record confirmed project requirements and decisions as they arise, keep a short checkpoint before work and after meaningful progress, and resume an interrupted coding task or draft PR from the project files and working tree.
+description: Record confirmed project requirements and decisions as they arise, keep a short checkpoint before work, when plans change, and after meaningful progress, and resume an interrupted coding task or draft PR from the project files and working tree.
 ---
 
 # Handoff
@@ -22,14 +22,16 @@ Use the current project's existing project document, usually `PROJECT.md`. Respe
 
 ## Resume here
 
-Keep a short, current checkpoint in the project document. Update it in place. Use the following fields as needed:
+Write the initial checkpoint in the project document before the first substantial implementation step. The agent doing the work owns the checkpoint. Whenever the plan changes, update **Resume here** in place before continuing under the revised plan. Refresh it again when a meaningful chunk lands, a relevant check completes, or you pause or hand off the work.
 
-- **Task and status** — the current objective and whether it is in progress, blocked, or ready for review. Link to the applicable requirement, plan step, or PR.
-- **Working copy** — the exact checkout or worktree path, branch, and PR when known. Record the local HEAD, which staged, unstaged, or new files matter to the next step, and which work has reached GitHub when those states differ.
-- **Verified** — the most recent relevant check and observed result, including the command or evidence location. Identify pending and interrupted checks.
-- **Next** — the next authorized action or unresolved decision.
+Keep the checkpoint short and use the fields that apply:
 
-Write the initial checkpoint before the first substantial implementation step. Refresh it when a decision changes the work, a meaningful chunk lands, or a relevant check completes. Keep enough detail to survive a cutoff and keep routine command output in its original location.
+- **Task and status** — State the current objective and link directly to the latest plan and active step or decision. Replace superseded links and next steps. If the plan lives in an agent-specific artifact the next agent may not be able to open, summarize the decision and next step in the checkpoint itself.
+- **Stopping point** — Say what was planned, what was actually completed, and the first unfinished step. Record any blockers and identify checks that are pending or were interrupted.
+- **Working copy** — Record the exact checkout or worktree path, branch, local HEAD, and PR when known. List relevant staged, unstaged, and new files. Identify work that exists only locally and work that has reached GitHub.
+- **Verified** — Record the most recent relevant check and observed result, including the command or evidence location. Keep routine command output in its original location.
+- **Test environment** — Flag known defaults or dependencies that can invalidate results or change persistent state. For example, a Docker test command may inherit the running app’s MySQL settings. Record the intended disposable database or fixture, any environment overrides needed to select it, and how to confirm the effective target before running tests. If a run changed persistent state, record what was observed and whether recovery is still pending. Keep credentials out of the checkpoint.
+- **Next** — Name the first authorized action or unresolved decision.
 
 ### Checkpoint details for the current task
 
