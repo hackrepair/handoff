@@ -51,3 +51,41 @@ Tried it across two agents? [Open an issue](https://github.com/hackrepair/handof
 ## License
 
 Handoff is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). You can copy, modify, and share it, including for commercial use, without attribution.
+
+## Sponsors
+
+**Handoff** is free because two companies keep the lights on.
+
+<table>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <a href="https://tvcnet.com/"><img alt="TVCNet" src=".github/sponsors/tvcnet.png" width="180"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://tvcnet.com/"><b>TVCNet</b></a>: <b>Move in. We'll carry the boxes.</b> Free website migration from one of the highest-rated WordPress and cPanel hosts in North America, since 1997.<br>
+      “Human Support for Human Professionals”<br><br>
+      <b>Why TVCNet?</b><br>
+      cPanel hosting with LiteSpeed<br>
+      WordPress experts<br>
+      Free website migration and backup restoration<br>
+      24/7 support<br><br>
+      🤝 Handing off your hosting can be easy, too.<br><br>
+      <a href="https://tvcnet.com/"><b>Visit TVCNet →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <a href="https://hackrepair.com/"><img alt="HackRepair.com" src=".github/sponsors/hackrepair.png" width="180"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://hackrepair.com/"><b>HackRepair.com</b></a>: <b>Who you call when it gets hacked.</b> WordPress hack repair and malware removal by Jim Walker, The Hack Repair Guy.<br><br>
+      <b>Why HackRepair.com?</b><br>
+      Most sites fixed in 2 hours<br>
+      Flat-fee pricing<br>
+      WordPress and plugin upgrades included<br>
+      A real person in San Diego<br><br>
+      🚨 Did somebody pick up your website without asking? Call for a <b>free website security review</b>: <b>(619) 479-6637</b><br><br>
+      <a href="https://hackrepair.com/"><b>Visit HackRepair.com →</b></a>
+    </td>
+  </tr>
+</table>
